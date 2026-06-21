@@ -1,0 +1,6 @@
+{
+  "name": "Fake Currency Detector & Scanner",
+  "description": "A real-time currency scanner and authenticity checker that processes camera frames to simulate security feature verification and note validation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
